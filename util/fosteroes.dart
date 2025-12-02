@@ -30,7 +30,7 @@ class SolveCommand extends Command<bool> {
       'date',
       abbr: 'd',
       defaultsTo: dateFormat.format(DateTime.now()),
-      help: 'Date to fetch puzzles for (default = today)',
+      help: 'Date to fetch puzzles for',
     );
     argParser.addOption('seed', abbr: 's', help: 'Seed to use for autogen puzzles');
     argParser.addOption(
