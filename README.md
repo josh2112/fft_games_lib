@@ -11,7 +11,6 @@ Solves a Fosteroes or NYT Pips puzzle.
 fosteroes solve [arguments]
 -h, --help          Print this usage information.
 -d, --date          Date to fetch puzzles for (default = today)
-                    (defaults to "2025-12-02")
 -s, --seed          Seed to use for autogen puzzles
 -f, --difficulty    Puzzle difficulty (default = easy)
                     [easy (default), medium, hard]
